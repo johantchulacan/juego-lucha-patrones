@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>Personaje.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">juego-lucha</a> &gt; <a href="index.source.html" class="el_package">com.juego.model</a> &gt; <span class="el_source">Personaje.java</span></div><h1>Personaje.java</h1><pre class="source lang-java linenums">package com.juego.model;
+
+public class Personaje {
+    protected String nombre;
+    protected int puntosDeVida;
+    protected int poderAtaque;
+    protected int defensa;
+
+<span class="fc" id="L9">    public Personaje() {}</span>
+
+<span class="fc" id="L11">    public Personaje(String nombre, int puntosDeVida, int poderAtaque, int defensa) {</span>
+<span class="fc" id="L12">        this.nombre = nombre;</span>
+<span class="fc" id="L13">        this.puntosDeVida = puntosDeVida;</span>
+<span class="fc" id="L14">        this.poderAtaque = poderAtaque;</span>
+<span class="fc" id="L15">        this.defensa = defensa;</span>
+<span class="fc" id="L16">    }</span>
+
+    public void atacar(Personaje oponente) {
+<span class="pc bpc" id="L19" title="1 of 2 branches missed.">        if (oponente == null) return;</span>
+<span class="fc" id="L20">        System.out.println(&quot;\n--- ¡&quot; + this.getNombre() + &quot; pasa al ataque! ---&quot;);</span>
+<span class="fc" id="L21">        int danoBase = this.getPoderAtaque();</span>
+<span class="fc" id="L22">        oponente.recibirDano(danoBase);</span>
+<span class="fc" id="L23">    }</span>
+
+    public void recibirDano(int danoInfundido) {
+<span class="fc" id="L26">        int danoNeto = danoInfundido - this.getDefensa();</span>
+<span class="pc bpc" id="L27" title="1 of 2 branches missed.">        if (danoNeto &lt; 5) danoNeto = 5; </span>
+
+<span class="fc" id="L29">        this.puntosDeVida -= danoNeto;</span>
+<span class="fc bfc" id="L30" title="All 2 branches covered.">        if (this.puntosDeVida &lt; 0) this.puntosDeVida = 0;</span>
+
+<span class="fc" id="L32">        System.out.println(this.getNombre() + &quot; absorbió daño con &quot; + this.getDefensa() + &quot; de defensa. Perdió &quot; + danoNeto + &quot; HP. (Vida restante: &quot; + this.puntosDeVida + &quot;)&quot;);</span>
+<span class="fc" id="L33">    }</span>
+
+    public boolean estaVivo() {
+<span class="fc bfc" id="L36" title="All 2 branches covered.">        return this.puntosDeVida &gt; 0;</span>
+    }
+
+<span class="fc" id="L39">    public String getNombre() { return nombre; }</span>
+<span class="fc" id="L40">    public int getPuntosDeVida() { return puntosDeVida; }</span>
+<span class="fc" id="L41">    public int getPoderAtaque() { return poderAtaque; }</span>
+<span class="fc" id="L42">    public int getDefensa() { return defensa; }</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.9.202303310957</span></div></body></html>

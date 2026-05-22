@@ -1,0 +1,7 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+juego-lucha,com.juego.patrones.decorator,PersonajeDecorator,16,6,0,0,4,3,4,1,4,1
+juego-lucha,com.juego.patrones.decorator,EspadaDecorator,0,15,0,0,0,4,0,3,0,3
+juego-lucha,com.juego.patrones.decorator,EscudoDecorator,0,15,0,0,0,4,0,3,0,3
+juego-lucha,com.juego.patrones.builder,PersonajeBuilder,0,47,0,0,0,14,0,6,0,6
+juego-lucha,com.juego.juego,JuegoLucha,128,0,8,0,35,0,6,0,2,0
+juego-lucha,com.juego.model,Personaje,3,82,2,6,0,23,2,11,0,9

@@ -1,0 +1,6 @@
+com/juego/patrones/builder/PersonajeBuilder.class
+com/juego/model/Personaje.class
+com/juego/patrones/decorator/EspadaDecorator.class
+com/juego/patrones/decorator/PersonajeDecorator.class
+com/juego/juego/JuegoLucha.class
+com/juego/patrones/decorator/EscudoDecorator.class
